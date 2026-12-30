@@ -51,7 +51,7 @@ Inline links use `[visible text](URL)`. Relative links are helpful for repositor
 
 ```markdown
 [Install guide](docs/install.md)
-[Chapter 1](chapters/001-getting-started.md)
+[Chapter 1](001-getting-started.md)
 ```
 
 Paths are relative to the current Markdown file. From a file in `docs/`, a link to a sibling file might be `[FAQ](faq.md)`. A link to a parent file might use `../README.md`. Use clear link text such as “Install the extension” instead of “click here.”

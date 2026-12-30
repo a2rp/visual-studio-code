@@ -30,44 +30,44 @@ These notes are for students, new programmers, and developers who want to become
 
 | # | Chapter | Status |
 |---:|---|---|
-| 001 | [VS Code overview and editor concepts](chapters/001-vs-code-overview-and-editor-concepts.md) | Complete (examples; exercises solved) |
-| 002 | [Installation, updates, and platforms](chapters/002-installation-updates-and-platforms.md) | Complete (examples; exercises solved) |
-| 003 | [First launch and workbench tour](chapters/003-first-launch-and-workbench-tour.md) | Complete (examples; exercises solved) |
-| 004 | [Command Palette, Quick Open, and Activity Bar](chapters/004-command-palette-quick-open-and-activity-bar.md) | Complete (examples; exercises solved) |
-| 005 | [Files, folders, projects, and workspaces](chapters/005-files-folders-projects-and-workspaces.md) | Complete (examples; exercises solved) |
-| 006 | [Editing basics, selection, and lines](chapters/006-editing-basics-selection-and-lines.md) | Complete (examples; exercises solved) |
-| 007 | [Navigation, symbols, and code outlining](chapters/007-navigation-symbols-and-code-outlining.md) | Complete (examples; exercises solved) |
-| 008 | [Multi-cursor, refactoring, and code actions](chapters/008-multicursor-refactoring-and-code-actions.md) | Complete (examples; exercises solved) |
-| 009 | [Search, replace, and regular expressions](chapters/009-search-replace-and-regular-expressions.md) | Complete (examples; exercises solved) |
-| 010 | [Settings scopes and settings JSON](chapters/010-settings-scopes-and-settings-json.md) | Complete (examples; exercises solved) |
-| 011 | [Profiles, Settings Sync, and portability](chapters/011-profiles-settings-sync-and-portability.md) | Complete (examples; exercises solved) |
-| 012 | [Themes, icons, and accessibility options](chapters/012-themes-icons-and-accessibility-options.md) | Complete (examples; exercises solved) |
-| 013 | [Keyboard shortcuts and keybinding customization](chapters/013-keyboard-shortcuts-and-keybinding-customization.md) | Complete (examples; exercises solved) |
-| 014 | [Extensions Marketplace and management](chapters/014-extensions-marketplace-installation-and-management.md) | Complete (examples; exercises solved) |
-| 015 | [Language support, IntelliSense, and language servers](chapters/015-language-support-intellisense-and-language-servers.md) | Complete (examples; exercises solved) |
-| 016 | [Formatting, linting, and diagnostics](chapters/016-formatting-linting-and-diagnostics.md) | Complete (examples; exercises solved) |
-| 017 | [Snippets, Emmet, and reusable code](chapters/017-snippets-emmet-and-reusable-code.md) | Complete (examples; exercises solved) |
-| 018 | [Integrated terminal, shells, and environments](chapters/018-integrated-terminal-shells-and-environments.md) | Complete (examples; exercises solved) |
-| 019 | [Tasks, builds, and automation](chapters/019-tasks-builds-and-automation.md) | Complete (examples; exercises solved) |
-| 020 | [Source Control, Git, and merge conflicts](chapters/020-source-control-git-and-merge-conflicts.md) | Complete (examples; exercises solved) |
-| 021 | [GitHub pull requests, issues, and Copilot workflows](chapters/021-github-pull-requests-issues-and-copilot-workflows.md) | Complete (examples; exercises solved) |
-| 022 | [Debugging, breakpoints, and launch configurations](chapters/022-debugging-breakpoints-and-launch-configurations.md) | Complete (examples; exercises solved) |
-| 023 | [Testing workflows and test discovery](chapters/023-testing-workflows-and-test-discovery.md) | Complete (examples; exercises solved) |
-| 024 | [Markdown preview and documentation workflows](chapters/024-markdown-preview-and-documentation-workflows.md) | Complete (examples; exercises solved) |
-| 025 | [Notebooks and data-science workflows](chapters/025-notebooks-and-data-science-workflows.md) | Complete (examples; exercises solved) |
-| 026 | [Remote development: WSL, SSH, and tunnels](chapters/026-remote-development-wsl-ssh-and-tunnels.md) | Complete (examples; exercises solved) |
-| 027 | [Dev Containers and containerized workspaces](chapters/027-dev-containers-and-containerized-workspaces.md) | Complete (examples; exercises solved) |
-| 028 | [Web development: HTML, CSS, and JavaScript](chapters/028-web-development-html-css-and-javascript.md) | Complete (examples; exercises solved) |
-| 029 | [Language-specific workflows](chapters/029-language-specific-workflows-dotnet-python-java-and-more.md) | Complete (examples; exercises solved) |
-| 030 | [Workbench layouts and editor customization](chapters/030-workbench-layouts-and-editor-customization.md) | Complete (examples; exercises solved) |
-| 031 | [Live Share and collaborative development](chapters/031-live-share-and-collaborative-development.md) | Complete (examples; exercises solved) |
-| 032 | [Workspace Trust, security, secrets, and privacy](chapters/032-workspace-trust-security-secrets-and-privacy.md) | Complete (examples; exercises solved) |
-| 033 | [Accessibility, productivity, and workflows](chapters/033-accessibility-productivity-and-workflows.md) | Complete (examples; exercises solved) |
-| 034 | [Performance, troubleshooting, and recovery](chapters/034-performance-troubleshooting-and-recovery.md) | Complete (examples; exercises solved) |
-| 035 | [Command-line interface and automation](chapters/035-command-line-interface-and-automation.md) | Complete (examples; exercises solved) |
-| 036 | [Extension development and customization API](chapters/036-extension-development-and-customization-api.md) | Complete (examples; exercises solved) |
-| 037 | [Capstone: setup to shipping](chapters/037-capstone-project-from-setup-to-shipping.md) | Complete (examples; exercises solved) |
-| 038 | [Quick reference, glossary, and further learning](chapters/038-quick-reference-glossary-and-further-learning.md) | Complete (examples; exercises solved) |
+| 001 | [VS Code overview and editor concepts](notes/001-vs-code-overview-and-editor-concepts.md) | Complete (examples; exercises solved) |
+| 002 | [Installation, updates, and platforms](notes/002-installation-updates-and-platforms.md) | Complete (examples; exercises solved) |
+| 003 | [First launch and workbench tour](notes/003-first-launch-and-workbench-tour.md) | Complete (examples; exercises solved) |
+| 004 | [Command Palette, Quick Open, and Activity Bar](notes/004-command-palette-quick-open-and-activity-bar.md) | Complete (examples; exercises solved) |
+| 005 | [Files, folders, projects, and workspaces](notes/005-files-folders-projects-and-workspaces.md) | Complete (examples; exercises solved) |
+| 006 | [Editing basics, selection, and lines](notes/006-editing-basics-selection-and-lines.md) | Complete (examples; exercises solved) |
+| 007 | [Navigation, symbols, and code outlining](notes/007-navigation-symbols-and-code-outlining.md) | Complete (examples; exercises solved) |
+| 008 | [Multi-cursor, refactoring, and code actions](notes/008-multicursor-refactoring-and-code-actions.md) | Complete (examples; exercises solved) |
+| 009 | [Search, replace, and regular expressions](notes/009-search-replace-and-regular-expressions.md) | Complete (examples; exercises solved) |
+| 010 | [Settings scopes and settings JSON](notes/010-settings-scopes-and-settings-json.md) | Complete (examples; exercises solved) |
+| 011 | [Profiles, Settings Sync, and portability](notes/011-profiles-settings-sync-and-portability.md) | Complete (examples; exercises solved) |
+| 012 | [Themes, icons, and accessibility options](notes/012-themes-icons-and-accessibility-options.md) | Complete (examples; exercises solved) |
+| 013 | [Keyboard shortcuts and keybinding customization](notes/013-keyboard-shortcuts-and-keybinding-customization.md) | Complete (examples; exercises solved) |
+| 014 | [Extensions Marketplace and management](notes/014-extensions-marketplace-installation-and-management.md) | Complete (examples; exercises solved) |
+| 015 | [Language support, IntelliSense, and language servers](notes/015-language-support-intellisense-and-language-servers.md) | Complete (examples; exercises solved) |
+| 016 | [Formatting, linting, and diagnostics](notes/016-formatting-linting-and-diagnostics.md) | Complete (examples; exercises solved) |
+| 017 | [Snippets, Emmet, and reusable code](notes/017-snippets-emmet-and-reusable-code.md) | Complete (examples; exercises solved) |
+| 018 | [Integrated terminal, shells, and environments](notes/018-integrated-terminal-shells-and-environments.md) | Complete (examples; exercises solved) |
+| 019 | [Tasks, builds, and automation](notes/019-tasks-builds-and-automation.md) | Complete (examples; exercises solved) |
+| 020 | [Source Control, Git, and merge conflicts](notes/020-source-control-git-and-merge-conflicts.md) | Complete (examples; exercises solved) |
+| 021 | [GitHub pull requests, issues, and Copilot workflows](notes/021-github-pull-requests-issues-and-copilot-workflows.md) | Complete (examples; exercises solved) |
+| 022 | [Debugging, breakpoints, and launch configurations](notes/022-debugging-breakpoints-and-launch-configurations.md) | Complete (examples; exercises solved) |
+| 023 | [Testing workflows and test discovery](notes/023-testing-workflows-and-test-discovery.md) | Complete (examples; exercises solved) |
+| 024 | [Markdown preview and documentation workflows](notes/024-markdown-preview-and-documentation-workflows.md) | Complete (examples; exercises solved) |
+| 025 | [Notebooks and data-science workflows](notes/025-notebooks-and-data-science-workflows.md) | Complete (examples; exercises solved) |
+| 026 | [Remote development: WSL, SSH, and tunnels](notes/026-remote-development-wsl-ssh-and-tunnels.md) | Complete (examples; exercises solved) |
+| 027 | [Dev Containers and containerized workspaces](notes/027-dev-containers-and-containerized-workspaces.md) | Complete (examples; exercises solved) |
+| 028 | [Web development: HTML, CSS, and JavaScript](notes/028-web-development-html-css-and-javascript.md) | Complete (examples; exercises solved) |
+| 029 | [Language-specific workflows](notes/029-language-specific-workflows-dotnet-python-java-and-more.md) | Complete (examples; exercises solved) |
+| 030 | [Workbench layouts and editor customization](notes/030-workbench-layouts-and-editor-customization.md) | Complete (examples; exercises solved) |
+| 031 | [Live Share and collaborative development](notes/031-live-share-and-collaborative-development.md) | Complete (examples; exercises solved) |
+| 032 | [Workspace Trust, security, secrets, and privacy](notes/032-workspace-trust-security-secrets-and-privacy.md) | Complete (examples; exercises solved) |
+| 033 | [Accessibility, productivity, and workflows](notes/033-accessibility-productivity-and-workflows.md) | Complete (examples; exercises solved) |
+| 034 | [Performance, troubleshooting, and recovery](notes/034-performance-troubleshooting-and-recovery.md) | Complete (examples; exercises solved) |
+| 035 | [Command-line interface and automation](notes/035-command-line-interface-and-automation.md) | Complete (examples; exercises solved) |
+| 036 | [Extension development and customization API](notes/036-extension-development-and-customization-api.md) | Complete (examples; exercises solved) |
+| 037 | [Capstone: setup to shipping](notes/037-capstone-project-from-setup-to-shipping.md) | Complete (examples; exercises solved) |
+| 038 | [Quick reference, glossary, and further learning](notes/038-quick-reference-glossary-and-further-learning.md) | Complete (examples; exercises solved) |
 
 ## Prerequisites and tools
 
